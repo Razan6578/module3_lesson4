@@ -3,6 +3,7 @@ from django.db import models
 # Модель "Роль"
 class Role(models.Model):
     name = models.CharField(max_length=20)
+    #name = models.TextField()
 
 # Модель "Користувач"
 class User(models.Model):
